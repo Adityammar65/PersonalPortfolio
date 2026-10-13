@@ -11,6 +11,65 @@ export const projects = [
   {
     id: 1,
 
+    slug: "gis-dashboard",
+
+    title: "GIS Dashboard",
+
+    tagline: "Interactive Web Based GIS Monitoring System for Internet Infrastructure",
+
+    description: "A map based GIS dashboard for monitoring and managing network assets specifically poles and ONTs. Built using Laravel & Inertia, React, and Leaflet, it supports region-based management, asset photos, and activity notifications.",
+
+    role: "Fullstack Developer",
+
+    duration: "August 2026 - October 2026",
+
+    status: "Completed",
+
+    github: "https://github.com/Adityammar65/gis-dashboard",
+
+    demo: null,
+
+    tech: ["React", "Vite", "Tailwind CSS", "JavaScript", "Inertia.js", "Laravel", "Leaflet.js"],
+
+    features: [
+      "Dashboard Analytics",
+      "Asset Management",
+      "GIS Mapping",
+      "Asset Location Tracking",
+      "Photo Management",
+      "Search and FIltering",
+      "Report Export",
+      "Activity Notifications",
+      "Operational Region Settings"
+    ],
+
+    architecture: [
+      {
+        title: "Frontend",
+        description:
+          "Built with React and Tailwind CSS using reusable components for a modern and responsive user interface.",
+      },
+      {
+        title: "Inertia.js",
+        description:
+          "Inertia.js connects the React frontend with Laravel controllers and transfers page data without requiring a separate REST API for page navigation.",
+      },
+      {
+        title: "Backend",
+        description:
+          "Laravel 12 with the MVC pattern handles routing, authentication, business logic, data validation, and MySQL database operations.",
+      },
+      {
+        title: "Map Engine",
+        description:
+          "Leaflet.js and React-Leaflet render interactive GIS maps, OpenStreetMap provides base map tiles, and Nominatim supports address search and geocoding.",
+      },
+    ],
+  },
+
+  {
+    id: 2,
+
     slug: "interminal",
 
     title: "InTerminal",
@@ -74,7 +133,7 @@ export const projects = [
   },
 
   {
-    id: 2,
+    id: 3,
 
     slug: "garage64",
 
@@ -134,7 +193,7 @@ export const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
 
     slug: "findsrv",
 
@@ -191,7 +250,7 @@ export const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
 
     slug: "filmku",
 
