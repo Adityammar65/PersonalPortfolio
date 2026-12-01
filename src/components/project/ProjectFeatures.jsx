@@ -12,12 +12,12 @@ export default function ProjectFeatures({ features = [] }) {
   if (!features.length) return null;
 
   return (
-    <section className="py-10 md:py-20">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="mb-12">
-          <h2 className="text-3xl font-bold text-white">Features</h2>
+    <section className="py-8 md:py-14">
+      <div className="mx-auto max-w-6xl">
+        <div className="mb-8">
+          <h2 className="text-3xl font-bold text-ink">Features</h2>
 
-          <p className="mt-3 max-w-2xl text-zinc-400">
+          <p className="mt-3 max-w-2xl text-muted">
             Key functionality implemented in this project.
           </p>
         </div>
@@ -36,13 +36,13 @@ export default function ProjectFeatures({ features = [] }) {
                   delay: index * 0.08,
                   duration: 0.45,
                 }}
-                className="group rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-xl transition-all duration-300 hover:border-cyan-400/40 hover:bg-cyan-500/5"
+                className="group rounded-2xl border border-line bg-surface p-6 backdrop-blur-xl transition-all duration-300 hover:border-accent/40 hover:bg-accent/5"
               >
-                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-500/10 text-xl text-cyan-400 transition group-hover:scale-110">
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-yellow/70 text-xl text-accent transition group-hover:scale-110">
                   <Icon />
                 </div>
 
-                <h3 className="font-semibold text-white">{feature}</h3>
+                <h3 className="font-semibold text-on-surface">{feature}</h3>
               </motion.div>
             );
           })}

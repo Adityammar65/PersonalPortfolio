@@ -3,16 +3,18 @@ import { Navbar, Footer, BackgroundDecor } from "../components";
 
 export default function MainLayout() {
   return (
-    <div className="relative min-h-screen bg-slate-900">
+    <div className="relative isolate min-h-screen bg-paper text-body">
       <BackgroundDecor />
 
-      <Navbar />
+      <div className="relative z-10">
+        <Navbar />
 
-      <main className="relative z-10">
-        <Outlet />
-      </main>
+        <main>
+          <Outlet />
+        </main>
 
-      <Footer />
+        <Footer />
+      </div>
     </div>
   );
 }

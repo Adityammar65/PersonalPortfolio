@@ -2,198 +2,49 @@ import { AnimatedSection } from "../";
 
 export default function Experience() {
   return (
-    <AnimatedSection id="experience" className="py-16 md:py-20 lg:py-24">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6">
-        <h1 className="text-3xl md:text-4xl font-bold text-white text-center">
-          Experience
-        </h1>
-
-        <p className="text-slate-400 text-center mt-4 max-w-2xl mx-auto text-sm sm:text-base leading-7">
-          My professional and academic experiences that have helped shape my
-          technical and collaborative skills.
-        </p>
-
-        <div
-          className="
-            mt-12
-            md:mt-16
-
-            rounded-2xl
-            border
-            border-slate-700
-            bg-slate-800/40
-            backdrop-blur-md
-
-            p-6
-            sm:p-8
-
-            transition-all
-            duration-300
-
-            hover:-translate-y-2
-            hover:border-blue-500
-            hover:shadow-[0_0_40px_rgba(59,130,246,.15)]
-          "
-        >
-          <div
-            className="
-              flex
-              flex-col
-              sm:flex-row
-              sm:justify-between
-              sm:items-start
-              gap-4
-            "
-          >
-            <div>
-              <h2 className="text-xl sm:text-2xl font-semibold text-white leading-snug">
-                Web Programming Teaching Assistant
-              </h2>
-
-              <p className="text-blue-400 font-medium mt-2">
-                Amikom University Yogyakarta
-              </p>
-            </div>
-
-            <span
-              className="
-                self-start
-                px-4
-                py-2
-                rounded-full
-                bg-blue-500/10
-                text-blue-300
-                text-xs
-                sm:text-sm
-                whitespace-nowrap
-              "
-            >
-              2025 - Present
-            </span>
-          </div>
-
-          <p className="mt-8 text-slate-300 leading-7 sm:leading-8 text-sm sm:text-base">
-            Assisted students during Web Programming laboratory sessions by
-            explaining programming concepts, troubleshooting coding issues, and
-            providing guidance on practical assignments. Collaborated with
-            lecturers to ensure effective learning and helped maintain a
-            productive classroom environment.
-          </p>
-
-          <div className="flex flex-wrap gap-2 sm:gap-3 mt-8">
-            {["HTML", "CSS", "JavaScript", "Bootstrap 5"].map(
-              (skill) => (
-                <span
-                  key={skill}
-                  className="
-                  px-3
-                  py-1
-                  rounded-full
-                  bg-blue-500/10
-                  border
-                  border-blue-500/20
-                  text-blue-300
-                  text-xs
-                  sm:text-sm
-                "
-                >
-                  {skill}
-                </span>
-              ),
-            )}
-          </div>
+    <AnimatedSection id="experience" className="px-5 py-16 sm:px-6 md:py-20 lg:py-24">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-10 text-center md:mb-12">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-accent">Timeline</p>
+          <h1 className="text-3xl font-bold text-ink md:text-4xl">Experience</h1>
         </div>
-
-        <div
-          className="
-            mt-12
-            md:mt-16
-
-            rounded-2xl
-            border
-            border-slate-700
-            bg-slate-800/40
-            backdrop-blur-md
-
-            p-6
-            sm:p-8
-
-            transition-all
-            duration-300
-
-            hover:-translate-y-2
-            hover:border-blue-500
-            hover:shadow-[0_0_40px_rgba(59,130,246,.15)]
-          "
-        >
-          <div
-            className="
-              flex
-              flex-col
-              sm:flex-row
-              sm:justify-between
-              sm:items-start
-              gap-4
-            "
-          >
-            <div>
-              <h2 className="text-xl sm:text-2xl font-semibold text-white leading-snug">
-                Object Oriented Programming Teaching Assistant
-              </h2>
-
-              <p className="text-blue-400 font-medium mt-2">
-                Amikom University Yogyakarta
-              </p>
-            </div>
-
-            <span
-              className="
-                self-start
-                px-4
-                py-2
-                rounded-full
-                bg-blue-500/10
-                text-blue-300
-                text-xs
-                sm:text-sm
-                whitespace-nowrap
-              "
-            >
-              2025 - Present
-            </span>
-          </div>
-
-          <p className="mt-8 text-slate-300 leading-7 sm:leading-8 text-sm sm:text-base">
-            Assisted students during Object Oriented Programming laboratory sessions by
-            explaining programming concepts, troubleshooting coding issues, and
-            providing guidance on practical assignments. Collaborated with
-            lecturers to ensure effective learning and helped maintain a
-            productive classroom environment.
-          </p>
-
-          <div className="flex flex-wrap gap-2 sm:gap-3 mt-8">
-            {["Python", "OOP", "Streamlit"].map(
-              (skill) => (
-                <span
-                  key={skill}
-                  className="
-                  px-3
-                  py-1
-                  rounded-full
-                  bg-blue-500/10
-                  border
-                  border-blue-500/20
-                  text-blue-300
-                  text-xs
-                  sm:text-sm
-                "
-                >
-                  {skill}
-                </span>
-              ),
-            )}
-          </div>
-        </div>
+        <p className="mx-auto max-w-3xl text-sm leading-8 text-muted sm:text-base mb-12 md:mb-16">My professional and academic experiences that have helped shape my technical and collaborative skills.</p>
+        <ol className="relative space-y-8">
+          <li className="relative pl-8 sm:pl-12 before:absolute before:left-2 before:top-0 before:h-full before:w-[2px] before:bg-line before:last:h-0 sm:before:left-4 sm:before:top-4">
+            <article className="rounded-2xl border border-line bg-surface-dark p-6 sm:p-8 transition hover:border-accent hover:shadow-lg">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
+                <div>
+                  <h2 className="text-xl font-semibold text-on-surface leading-snug sm:text-2xl">Web Programming Teaching Assistant</h2>
+                  <p className="mt-1 text-on-surface font-medium">Amikom University Yogyakarta</p>
+                </div>
+                <time className="shrink-0 rounded-full bg-yellow px-4 py-1.5 text-xs font-semibold text-accent-strong whitespace-nowrap sm:text-sm">2025 – Present</time>
+              </div>
+              <p className="mt-6 text-sm leading-8 text-on-surface sm:text-base">Assisted students during Web Programming laboratory sessions by explaining programming concepts, troubleshooting coding issues, and providing guidance on practical assignments. Collaborated with lecturers to ensure effective learning and helped maintain a productive classroom environment.</p>
+              <ul className="mt-6 flex flex-wrap gap-2" aria-label="Technologies used">
+                {['HTML', 'CSS', 'JavaScript', 'Bootstrap 5'].map((s) => (
+                  <li key={s} className="rounded-full bg-yellow/40 px-3 py-1 text-xs font-semibold text-on-surface sm:text-sm">{s}</li>
+                ))}
+              </ul>
+            </article>
+          </li>
+          <li className="relative pl-8 sm:pl-12 before:absolute before:left-2 before:top-0 before:h-full before:w-[2px] before:bg-line before:last:h-0 sm:before:left-4 sm:before:top-4">
+            <article className="rounded-2xl border border-line bg-surface-dark p-6 sm:p-8 transition hover:border-accent hover:shadow-lg">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
+                <div>
+                  <h2 className="text-xl font-semibold text-on-surface leading-snug sm:text-2xl">Object Oriented Programming Teaching Assistant</h2>
+                  <p className="mt-1 text-on-surface font-medium">Amikom University Yogyakarta</p>
+                </div>
+                <time className="shrink-0 rounded-full bg-yellow px-4 py-1.5 text-xs font-semibold text-accent-strong whitespace-nowrap sm:text-sm">2025 – Present</time>
+              </div>
+              <p className="mt-6 text-sm leading-8 text-on-surface sm:text-base">Assisted students during Object Oriented Programming laboratory sessions by explaining programming concepts, troubleshooting coding issues, and providing guidance on practical assignments. Collaborated with lecturers to ensure effective learning and helped maintain a productive classroom environment.</p>
+              <ul className="mt-6 flex flex-wrap gap-2" aria-label="Technologies used">
+                {['Python', 'OOP', 'Streamlit'].map((s) => (
+                  <li key={s} className="rounded-full bg-yellow/40 px-3 py-1 text-xs font-semibold text-on-surface sm:text-sm">{s}</li>
+                ))}
+              </ul>
+            </article>
+          </li>
+        </ol>
       </div>
     </AnimatedSection>
   );

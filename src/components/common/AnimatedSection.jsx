@@ -1,9 +1,6 @@
 import { motion } from "framer-motion";
-import useScrollDirection from "../../hooks/useScrollDirection";
 
 export default function AnimatedSection({ children, id, className = "" }) {
-  const direction = useScrollDirection();
-
   return (
     <motion.section
       id={id}

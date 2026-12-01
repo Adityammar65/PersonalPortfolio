@@ -1,22 +1,39 @@
-import { motion } from "framer-motion";
+import { Icon } from "@iconify/react";
+import { useScroll, useTransform, motion } from "framer-motion";
 
-import { FaReact, FaLaravel, FaPhp, FaPython } from "react-icons/fa";
+const techIcons = [
+  { name: "simple-icons:react", x: "8%", y: "14%", size: 58, rotate: "-12deg", distance: 130 },
+  { name: "simple-icons:javascript", x: "82%", y: "12%", size: 46, rotate: "10deg", distance: 190 },
+  { name: "simple-icons:laravel", x: "90%", y: "42%", size: 56, rotate: "8deg", distance: 110 },
+  { name: "simple-icons:python", x: "5%", y: "58%", size: 50, rotate: "-8deg", distance: 170 },
+  { name: "simple-icons:tailwindcss", x: "86%", y: "76%", size: 62, rotate: "-10deg", distance: 140 },
+  { name: "simple-icons:mysql", x: "15%", y: "88%", size: 48, rotate: "12deg", distance: 100 },
+  { name: "simple-icons:vite", x: "48%", y: "6%", size: 40, rotate: "8deg", distance: 160 },
+  { name: "simple-icons:github", x: "72%", y: "56%", size: 42, rotate: "-8deg", distance: 120 },
+];
 
-import {
-  SiJavascript,
-  SiTailwindcss,
-  SiMysql,
-  SiCodeigniter,
-} from "react-icons/si";
+function ParallaxIcon({ name, x, y, size, rotate, distance }) {
+  const { scrollY } = useScroll();
+  const translateY = useTransform(scrollY, [0, 1600], [0, -distance]);
+  const opacity = useTransform(scrollY, [0, 1200], [1, 0.55]);
+
+  return (
+    <motion.div
+      className="absolute"
+      style={{ left: x, top: y, y: translateY, opacity, rotate, color: "rgb(143 63 4 / 0.45)" }}
+    >
+      <Icon icon={name} width={size} height={size} />
+    </motion.div>
+  );
+}
 
 export default function BackgroundDecor() {
   return (
-    <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-      <div className="absolute -top-52 -left-52 w-[500px] h-[500px] rounded-full bg-blue-500/40 blur-[120px]" />
-
-      <div className="absolute -bottom-52 -right-52 w-[500px] h-[500px] rounded-full bg-cyan-500/40 blur-[120px]" />
-
-      <div className="absolute top-1/2 left-1/2 w-[300px] h-[300px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-indigo-500/20 blur-[100px]" />
+    <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+      <div className="absolute -left-52 -top-52 h-[500px] w-[500px] rounded-full bg-yellow/20 blur-[120px]" />
+      <div className="absolute -bottom-52 -right-52 h-[500px] w-[500px] rounded-full bg-green/15 blur-[120px]" />
+      <div className="absolute left-1/2 top-1/2 h-[300px] w-[300px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/10 blur-[100px]" />
+      {techIcons.map((tech) => <ParallaxIcon key={tech.name} {...tech} />)}
     </div>
   );
 }

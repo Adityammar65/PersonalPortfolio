@@ -5,10 +5,10 @@ export default function ProjectCard({ project }) {
   return (
     <div
       className="
-        rounded-2xl
+        flex h-full flex-col rounded-2xl
         border
-        border-slate-700
-        bg-slate-800/40
+        border-line
+        bg-surface-dark
         backdrop-blur-md
 
         p-5
@@ -18,19 +18,19 @@ export default function ProjectCard({ project }) {
         duration-300
 
         hover:-translate-y-2
-        hover:border-blue-500
-        hover:shadow-[0_0_40px_rgba(59,130,246,.15)]
+        hover:border-accent
+        hover:shadow-[0_12px_36px_var(--color-accent-shadow)]
       "
     >
-      <h3 className="text-xl sm:text-2xl font-semibold text-white">
+      <h3 className="text-xl sm:text-2xl font-semibold text-on-surface">
         {project.title}
       </h3>
 
-      <p className="mt-4 text-slate-400 leading-7 text-sm sm:text-base">
+      <p className="mt-4 text-on-surface leading-7 text-sm sm:text-base">
         {project.description}
       </p>
 
-      <div className="flex flex-wrap gap-2 mt-6">
+      <div className="mt-6 flex flex-wrap gap-2">
         {project.tech.map((tech) => (
           <span
             key={tech}
@@ -39,9 +39,10 @@ export default function ProjectCard({ project }) {
               py-1
               rounded-full
               border
-              border-blue-500/20
-              bg-blue-500/10
-              text-blue-300
+              border-accent/60
+              bg-yellow
+              text-on-surface
+              font-semibold
               text-xs
               sm:text-sm
             "
@@ -60,7 +61,7 @@ export default function ProjectCard({ project }) {
           sm:justify-between
 
           gap-4
-          mt-8
+          mt-auto pt-8
         "
       >
         {project.github ? (
@@ -72,9 +73,15 @@ export default function ProjectCard({ project }) {
               flex
               items-center
               gap-2
-              text-slate-300
-              hover:text-blue-400
+              px-3 py-1.5
+              rounded-lg
+              bg-yellow/70
+              text-on-surface
+              hover:bg-accent-strong
+              hover:text-paper
               transition
+              font-medium
+              whitespace-nowrap
             "
           >
             <FaGithub className="text-lg" />
@@ -87,8 +94,8 @@ export default function ProjectCard({ project }) {
         <Link
           to={`/projects/${project.slug}`}
           className="
-            text-blue-400
-            hover:text-blue-300
+            text-on-surface
+            hover:text-yellow
             transition
             font-medium
           "

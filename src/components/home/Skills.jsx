@@ -1,30 +1,18 @@
 import { AnimatedSection } from "../";
 import { SkillCard } from ".";
 
-import { skills } from "../../data/skills";
-
 export default function Skills() {
   return (
     <AnimatedSection id="skills" className="py-16 md:py-20 lg:py-24">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6">
-        <h1 className="text-3xl md:text-4xl font-bold text-white text-center">
-          Technical Skills
-        </h1>
-
-        <p className="text-slate-400 text-center mt-4 mb-12 md:mb-16 max-w-2xl mx-auto text-sm sm:text-base leading-7">
-          Specialized technologies, frameworks, and tools I use to build modern,
-          scalable, and responsive web applications.
-        </p>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-          {skills.map((category) => (
-            <SkillCard
-              key={category.title}
-              title={category.title}
-              items={category.items}
-            />
-          ))}
+      <div className="w-full">
+        <div className="mb-10 px-5 text-center sm:px-6 md:mb-12">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-accent">What I work with</p>
+          <h1 className="text-3xl font-bold text-ink md:text-4xl">Technical Skills</h1>
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-muted sm:text-base">
+            Explore my development environment, frameworks, tools, and core concepts.
+          </p>
         </div>
+        <SkillCard />
       </div>
     </AnimatedSection>
   );

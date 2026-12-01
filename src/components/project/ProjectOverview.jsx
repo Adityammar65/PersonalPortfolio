@@ -1,18 +1,18 @@
 export default function ProjectOverview({ project }) {
   return (
-    <section className="py-10 md:py-20">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="mb-12">
-          <h2 className="text-3xl font-bold text-white">Overview</h2>
+    <section className="py-8 md:py-14">
+      <div className="mx-auto max-w-6xl">
+        <div className="mb-8">
+          <h2 className="text-3xl font-bold text-ink">Overview</h2>
 
-          <p className="mt-3 max-w-2xl text-zinc-400">
+          <p className="mt-3 max-w-2xl text-muted">
             A brief introduction to the project, including its purpose,
             objectives, and the technologies used during development.
           </p>
         </div>
 
-        <div className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-xl">
-          <p className="text-lg leading-9 text-zinc-300">
+        <div className="rounded-3xl border border-line bg-surface p-8 backdrop-blur-xl">
+          <p className="text-lg leading-9 text-on-surface">
             {project.description}
           </p>
         </div>

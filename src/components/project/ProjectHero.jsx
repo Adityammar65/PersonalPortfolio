@@ -1,6 +1,4 @@
 import {
-  FaGithub,
-  FaGlobe,
   FaCalendar,
   FaUser,
   FaCircle,
@@ -8,50 +6,54 @@ import {
 
 export default function ProjectHero({ project }) {
   return (
-    <section className="relative overflow-hidden py-10 md:py-20">
+    <section className="relative overflow-hidden py-10 md:py-16">
       <div className="absolute inset-0">
-        <div className="absolute left-1/2 top-20 h-80 w-80 -translate-x-1/2 rounded-full bg-cyan-500/10 blur-[120px]" />
+        <div className="absolute left-1/2 top-20 h-80 w-80 -translate-x-1/2 rounded-full bg-yellow/50 blur-[120px]" />
       </div>
 
-      <div className="relative mx-auto max-w-6xl px-6">
+      <div className="relative mx-auto max-w-6xl">
         <span
           className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium backdrop-blur-xl ${
             project.status === "Completed"
-              ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-400"
-              : "border-yellow-500/30 bg-yellow-500/10 text-yellow-400"
+              ? "border-green/40 bg-green/10 text-green"
+              : "border-yellow/40 bg-yellow/10 text-yellow"
           }`}
         >
           <FaCircle className="text-[8px]" />
           {project.status}
         </span>
 
-        <h1 className="mt-6 text-4xl font-black tracking-tight text-white md:text-6xl">
+        <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_0.8fr] lg:items-end">
+          <div>
+          <h1 className="text-4xl font-black tracking-tight text-ink md:text-6xl">
           {project.title}
         </h1>
 
-        <p className="mt-4 text-xl text-cyan-400">{project.tagline}</p>
+        <p className="mt-4 text-xl text-accent">{project.tagline}</p>
 
-        <p className="mt-6 max-w-3xl leading-8 text-zinc-400">
+        <p className="mt-5 max-w-3xl leading-8 text-muted">
           {project.description}
         </p>
 
-        <div className="mt-10 grid gap-4 sm:grid-cols-3">
-          <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-xl">
-            <FaUser className="mb-3 text-cyan-400" />
-            <p className="text-sm text-zinc-500">Role</p>
-            <p className="mt-1 font-semibold text-white">{project.role}</p>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
+          <div className="rounded-2xl border border-line bg-surface p-5 backdrop-blur-xl">
+            <FaUser className="mb-3 text-accent" />
+            <p className="text-sm text-on-surface/80">Role</p>
+            <p className="mt-1 font-semibold text-on-surface">{project.role}</p>
           </div>
 
-          <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-xl">
-            <FaCalendar className="mb-3 text-cyan-400" />
-            <p className="text-sm text-zinc-500">Duration</p>
-            <p className="mt-1 font-semibold text-white">{project.duration}</p>
+          <div className="rounded-2xl border border-line bg-surface p-5 backdrop-blur-xl">
+            <FaCalendar className="mb-3 text-accent" />
+            <p className="text-sm text-on-surface/80">Duration</p>
+            <p className="mt-1 font-semibold text-on-surface">{project.duration}</p>
           </div>
 
-          <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-xl">
-            <FaCircle className="mb-3 text-cyan-400" />
-            <p className="text-sm text-zinc-500">Status</p>
-            <p className="mt-1 font-semibold text-white">{project.status}</p>
+          <div className="rounded-2xl border border-line bg-surface p-5 backdrop-blur-xl">
+            <FaCircle className="mb-3 text-accent" />
+            <p className="text-sm text-on-surface/80">Status</p>
+            <p className="mt-1 font-semibold text-on-surface">{project.status}</p>
+          </div>
           </div>
         </div>
       </div>

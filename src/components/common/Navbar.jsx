@@ -5,104 +5,42 @@ import { useLocation, useNavigate } from "react-router-dom";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-
   const location = useLocation();
   const navigate = useNavigate();
-
   const isHome = location.pathname === "/";
-
-  const menus = [
-    "home",
-    "about",
-    "skills",
-    "projects",
-    "experience",
-    "certificate",
-    "contact",
-  ];
+  const menus = ["home", "about", "skills", "projects", "experience", "certificate", "footer"];
 
   const handleNavigate = (section) => {
     setOpen(false);
+    if (!isHome) navigate("/", { state: { scrollTo: section } });
+  };
 
-    if (isHome) return;
+  const renderMenu = (menu) => {
+    const label = menu === "footer" ? "contact" : menu;
 
-    navigate("/", {
-      state: {
-        scrollTo: section,
-      },
-    });
+    return isHome ? (
+    <ScrollLink to={menu} smooth duration={600} offset={-80} onClick={() => setOpen(false)} className="capitalize cursor-pointer text-sm font-medium text-body transition hover:text-accent">
+      {label}
+    </ScrollLink>
+  ) : (
+    <button onClick={() => handleNavigate(menu)} className="capitalize text-sm font-medium text-body transition hover:text-accent">
+      {label}
+    </button>
+  );
   };
 
   return (
-    <nav className="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md">
-      <div className="max-w-7xl mx-auto px-6 py-4">
-        <div className="hidden md:flex justify-center">
-          <ul className="flex items-center gap-8 lg:gap-16 text-white/70 font-medium">
-            {menus.map((menu) => (
-              <li key={menu}>
-                {isHome ? (
-                  <ScrollLink
-                    to={menu}
-                    smooth
-                    duration={600}
-                    offset={-80}
-                    className="capitalize cursor-pointer hover:text-white transition"
-                  >
-                    {menu}
-                  </ScrollLink>
-                ) : (
-                  <button
-                    onClick={() => handleNavigate(menu)}
-                    className="capitalize cursor-pointer hover:text-white transition"
-                  >
-                    {menu}
-                  </button>
-                )}
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <div className="flex md:hidden justify-between items-center">
-          <h1 className="text-white font-semibold text-xl">
-            Personal Portfolio
-          </h1>
-
-          <button onClick={() => setOpen(!open)} className="text-white">
-            {open ? <X size={28} /> : <Menu size={28} />}
-          </button>
-        </div>
-
-        {open && (
-          <div className="mt-4 md:hidden">
-            <ul className="flex flex-col items-center gap-5 pb-4 text-white/70 font-medium">
-              {menus.map((menu) => (
-                <li key={menu}>
-                  {isHome ? (
-                    <ScrollLink
-                      to={menu}
-                      smooth
-                      duration={600}
-                      offset={-80}
-                      onClick={() => setOpen(false)}
-                      className="capitalize cursor-pointer hover:text-white transition"
-                    >
-                      {menu}
-                    </ScrollLink>
-                  ) : (
-                    <button
-                      onClick={() => handleNavigate(menu)}
-                      className="capitalize cursor-pointer hover:text-white transition"
-                    >
-                      {menu}
-                    </button>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+    <nav className="sticky top-0 z-50 border-b border-line/70 bg-paper/95 backdrop-blur-md">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-6">
+        <a href="/" className="text-lg font-bold tracking-tight text-ink">Aditya Ammar<span className="text-accent">.</span></a>
+        <ul className="hidden items-center gap-5 lg:gap-7 md:flex">{menus.map((menu) => <li key={menu}>{renderMenu(menu)}</li>)}</ul>
+        <button onClick={() => setOpen(!open)} className="rounded-lg border border-line p-2 text-ink md:hidden" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open}>
+          {open ? <X size={22} /> : <Menu size={22} />}
+        </button>
       </div>
+      {open && <div className="border-t border-line/70 bg-paper px-5 py-4 md:hidden">
+        <ul className="mx-auto grid max-w-7xl grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-3">{menus.map((menu) => <li key={menu}>{renderMenu(menu)}</li>)}</ul>
+      </div>}
     </nav>
   );
 }

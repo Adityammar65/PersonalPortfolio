@@ -1,12 +1,3 @@
-import {
-  FaCode,
-  FaDatabase,
-  FaFolderTree,
-  FaRoute,
-  FaServer,
-  FaTerminal,
-} from "react-icons/fa6";
-
 export const projects = [
   {
     id: 1,
@@ -25,9 +16,9 @@ export const projects = [
 
     status: "Completed",
 
-    github: "https://github.com/Adityammar65/gis-dashboard",
+    github: "https://github.com/Adityammar65/dashboard-gis",
 
-    demo: null,
+    demo: "https://dashboard-gis-roev.vercel.app",
 
     tech: ["React", "Vite", "Tailwind CSS", "JavaScript", "Inertia.js", "Laravel", "Leaflet.js"],
 
@@ -63,71 +54,6 @@ export const projects = [
         title: "Map Engine",
         description:
           "Leaflet.js and React-Leaflet render interactive GIS maps, OpenStreetMap provides base map tiles, and Nominatim supports address search and geocoding.",
-      },
-    ],
-  },
-
-  {
-    id: 2,
-
-    slug: "interminal",
-
-    title: "InTerminal",
-
-    tagline: "Interactive Web-Based Terminal Simulator",
-
-    description:
-      "InTerminal is a web-based terminal simulator built with React and Vite that recreates a realistic command-line experience for Windows, Linux, and macOS. It helps users learn and practice terminal commands through an interactive and educational environment.",
-
-    role: "Frontend Developer",
-
-    duration: "2026",
-
-    status: "In Development",
-
-    github: "https://github.com/Adityammar65/InTerminal",
-
-    demo: "https://interminal.vercel.app/",
-
-    tech: ["React", "Vite", "Tailwind CSS", "JavaScript"],
-
-    features: [
-      "Virtual File System",
-      "Command Parser",
-      "Windows Terminal Simulation",
-      "Linux Terminal Simulation (Coming Soon)",
-      "macOS Terminal Simulation (Coming Soon)",
-      "Sandbox Mode",
-      "Challenge Mode (Coming Soon)",
-      "Command History",
-      "Responsive Interface",
-    ],
-
-    architecture: [
-      {
-        title: "Frontend",
-        description:
-          "Built with React and Tailwind CSS using reusable components for a modern and responsive user interface.",
-      },
-      {
-        title: "Routing",
-        description:
-          "React Router manages client-side navigation between the landing page and project pages.",
-      },
-      {
-        title: "Command Engine",
-        description:
-          "Processes user input, parses commands, and executes command handlers to simulate a real terminal environment.",
-      },
-      {
-        title: "Virtual File System",
-        description:
-          "Implements an in-memory directory structure that supports common file and folder operations.",
-      },
-      {
-        title: "State Management",
-        description:
-          "React Hooks manage terminal history, current directory, cursor position, and command output throughout the application.",
       },
     ],
   },

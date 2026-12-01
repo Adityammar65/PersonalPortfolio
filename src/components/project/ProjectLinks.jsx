@@ -3,21 +3,21 @@ import { motion } from "framer-motion";
 
 export default function ProjectLinks({ project }) {
   return (
-    <section className="py-10 md:py-20">
-      <div className="mx-auto max-w-6xl px-6">
+    <section className="py-8 md:py-14">
+      <div className="mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-cyan-500/10 to-blue-500/5 p-10 backdrop-blur-xl"
+          className="overflow-hidden rounded-3xl border border-line bg-gradient-to-br from-accent/10 to-yellow/10 p-10 backdrop-blur-xl"
         >
           <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
             <div>
-              <h2 className="text-3xl font-bold text-white">
+              <h2 className="text-3xl font-bold text-ink">
                 Project Resources
               </h2>
 
-              <p className="mt-3 max-w-2xl text-zinc-400">
+              <p className="mt-3 max-w-2xl text-muted">
                 Explore the project's source code or try the live application if
                 a public demo is available.
               </p>
@@ -28,7 +28,7 @@ export default function ProjectLinks({ project }) {
                 href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-6 py-3 font-medium text-white transition hover:border-cyan-400 hover:bg-cyan-500/10"
+                className="inline-flex items-center gap-3 rounded-xl border border-line bg-surface px-6 py-3 font-medium text-ink transition hover:border-accent hover:bg-yellow/70"
               >
                 <FaGithub />
                 Source Code
@@ -39,13 +39,13 @@ export default function ProjectLinks({ project }) {
                   href={project.demo}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 rounded-xl bg-cyan-500 px-6 py-3 font-medium text-slate-900 transition hover:bg-cyan-400"
+                  className="inline-flex items-center gap-3 rounded-xl bg-accent-strong px-6 py-3 font-medium text-paper transition hover:bg-accent-strong"
                 >
                   <FaGlobe />
                   Live Demo
                 </a>
               ) : (
-                <div className="inline-flex items-center gap-3 rounded-xl border border-dashed border-zinc-700 px-6 py-3 text-zinc-500">
+                <div className="inline-flex items-center gap-3 rounded-xl border border-dashed border-line px-6 py-3 text-muted">
                   <FaArrowRight />
                   Demo is not available
                 </div>

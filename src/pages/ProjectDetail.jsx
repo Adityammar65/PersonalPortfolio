@@ -5,7 +5,6 @@ import {
   ProjectHero,
   ProjectOverview,
   ProjectFeatures,
-  ProjectTechStack,
   ProjectArchitecture,
   ProjectLinks,
 } from "../components";
@@ -20,10 +19,10 @@ export default function ProjectDetail() {
   }
 
   return (
-    <main className="relative overflow-hidden">
+    <main className="relative mx-auto max-w-7xl overflow-hidden px-5 sm:px-6">
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute left-20 top-32 h-80 w-80 rounded-full bg-cyan-500/5 blur-[140px]" />
-        <div className="absolute right-20 bottom-20 h-96 w-96 rounded-full bg-blue-500/5 blur-[160px]" />
+        <div className="absolute left-20 top-32 h-80 w-80 rounded-full bg-yellow/15 blur-[140px]" />
+        <div className="absolute right-20 bottom-20 h-96 w-96 rounded-full bg-green/10 blur-[160px]" />
       </div>
 
       <div className="relative">
@@ -32,8 +31,6 @@ export default function ProjectDetail() {
         <ProjectOverview project={project} />
 
         <ProjectFeatures features={project.features} />
-
-        <ProjectTechStack tech={project.tech} />
 
         <ProjectArchitecture architecture={project.architecture} />
 

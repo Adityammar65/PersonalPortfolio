@@ -9,7 +9,6 @@ import {
   Projects,
   Experience,
   Certificate,
-  Contact,
 } from "../components";
 
 export default function Home() {
@@ -45,7 +44,6 @@ export default function Home() {
       <Projects />
       <Experience />
       <Certificate />
-      <Contact />
     </>
   );
 }
