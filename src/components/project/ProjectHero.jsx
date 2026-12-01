@@ -31,7 +31,7 @@ export default function ProjectHero({ project }) {
 
         <p className="mt-4 text-xl text-accent">{project.tagline}</p>
 
-        <p className="mt-5 max-w-3xl leading-8 text-muted">
+        <p className="mt-5 max-w-3xl leading-8 text-section-copy">
           {project.description}
         </p>
 

@@ -17,7 +17,7 @@ export default function ProjectLinks({ project }) {
                 Project Resources
               </h2>
 
-              <p className="mt-3 max-w-2xl text-muted">
+              <p className="mt-3 max-w-2xl text-section-copy">
                 Explore the project's source code or try the live application if
                 a public demo is available.
               </p>
@@ -28,7 +28,7 @@ export default function ProjectLinks({ project }) {
                 href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 rounded-xl border border-line bg-surface px-6 py-3 font-medium text-ink transition hover:border-accent hover:bg-yellow/70"
+                className="inline-flex items-center gap-3 rounded-xl border border-line bg-surface px-6 py-3 font-medium text-ink transition hover:border-accent hover:bg-yellow hover:text-ink"
               >
                 <FaGithub />
                 Source Code
@@ -45,7 +45,7 @@ export default function ProjectLinks({ project }) {
                   Live Demo
                 </a>
               ) : (
-                <div className="inline-flex items-center gap-3 rounded-xl border border-dashed border-line px-6 py-3 text-muted">
+                <div className="inline-flex items-center gap-3 rounded-xl border border-dashed border-line px-6 py-3 text-section-copy">
                   <FaArrowRight />
                   Demo is not available
                 </div>

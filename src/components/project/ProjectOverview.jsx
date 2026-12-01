@@ -5,7 +5,7 @@ export default function ProjectOverview({ project }) {
         <div className="mb-8">
           <h2 className="text-3xl font-bold text-ink">Overview</h2>
 
-          <p className="mt-3 max-w-2xl text-muted">
+          <p className="mt-3 max-w-2xl text-section-copy">
             A brief introduction to the project, including its purpose,
             objectives, and the technologies used during development.
           </p>

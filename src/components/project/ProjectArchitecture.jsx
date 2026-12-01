@@ -14,7 +14,7 @@ export default function ProjectArchitecture({ architecture = [] }) {
             Project Architecture
           </h2>
 
-          <p className="mt-3 max-w-2xl text-muted">
+          <p className="mt-3 max-w-2xl text-section-copy">
             Overview of the application's architecture and how each major
             component works together.
           </p>

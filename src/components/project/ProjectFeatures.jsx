@@ -17,7 +17,7 @@ export default function ProjectFeatures({ features = [] }) {
         <div className="mb-8">
           <h2 className="text-3xl font-bold text-ink">Features</h2>
 
-          <p className="mt-3 max-w-2xl text-muted">
+          <p className="mt-3 max-w-2xl text-section-copy">
             Key functionality implemented in this project.
           </p>
         </div>

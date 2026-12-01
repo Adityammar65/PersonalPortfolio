@@ -20,7 +20,14 @@ function ParallaxIcon({ name, x, y, size, rotate, distance }) {
   return (
     <motion.div
       className="absolute"
-      style={{ left: x, top: y, y: translateY, opacity, rotate, color: "rgb(143 63 4 / 0.45)" }}
+      style={{
+        left: x,
+        top: y,
+        y: translateY,
+        opacity,
+        rotate,
+        color: "var(--color-accent-soft, rgb(143 63 4 / 0.45))",
+      }}
     >
       <Icon icon={name} width={size} height={size} />
     </motion.div>
@@ -30,9 +37,9 @@ function ParallaxIcon({ name, x, y, size, rotate, distance }) {
 export default function BackgroundDecor() {
   return (
     <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
-      <div className="absolute -left-52 -top-52 h-[500px] w-[500px] rounded-full bg-yellow/20 blur-[120px]" />
-      <div className="absolute -bottom-52 -right-52 h-[500px] w-[500px] rounded-full bg-green/15 blur-[120px]" />
-      <div className="absolute left-1/2 top-1/2 h-[300px] w-[300px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/10 blur-[100px]" />
+      <div className="absolute -left-52 -top-52 h-[500px] w-[500px] rounded-full blur-[120px]" style={{ backgroundColor: "color-mix(in srgb, var(--bg-glow-yellow) 20%, transparent)" }} />
+      <div className="absolute -bottom-52 -right-52 h-[500px] w-[500px] rounded-full blur-[120px]" style={{ backgroundColor: "color-mix(in srgb, var(--bg-glow-green) 15%, transparent)" }} />
+      <div className="absolute left-1/2 top-1/2 h-[300px] w-[300px] -translate-x-1/2 -translate-y-1/2 rounded-full blur-[100px]" style={{ backgroundColor: "color-mix(in srgb, var(--bg-glow-accent) 10%, transparent)" }} />
       {techIcons.map((tech) => <ParallaxIcon key={tech.name} {...tech} />)}
     </div>
   );

@@ -8,7 +8,7 @@ export default function Certificate() {
           Certificates
         </h1>
 
-        <p className="mx-auto mt-4 max-w-3xl text-center text-sm leading-7 text-muted sm:text-base">
+        <p className="mx-auto mt-4 max-w-3xl text-center text-sm leading-7 text-section-copy sm:text-base">
           Professional certifications and training that demonstrate my
           commitment to continuous learning and skill development.
         </p>
@@ -27,7 +27,7 @@ export default function Certificate() {
                 </p>
               </div>
 
-              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow/70 text-on-surface">
+              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow text-on-yellow dark:bg-nord13 dark:text-nord0">
                 2025
               </span>
             </div>
@@ -36,7 +36,7 @@ export default function Certificate() {
               {["IBM", "AI", "Granite"].map((tag) => (
                 <span
                   key={tag}
-                  className="px-3 py-1 rounded-full bg-yellow/70 border border-accent/60 text-on-surface text-xs sm:text-sm"
+                  className="px-3 py-1 rounded-full bg-yellow border border-accent/60 text-on-yellow text-xs sm:text-sm"
                 >
                   {tag}
                 </span>
@@ -66,7 +66,7 @@ export default function Certificate() {
                 </p>
               </div>
 
-              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow/70 text-on-surface">
+              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow text-on-yellow dark:bg-nord13 dark:text-nord0">
                 2025
               </span>
             </div>
@@ -75,7 +75,7 @@ export default function Certificate() {
               {["IBM", "AI", "Granite"].map((tag) => (
                 <span
                   key={tag}
-                  className="px-3 py-1 rounded-full bg-yellow/70 border border-accent/60 text-on-surface text-xs sm:text-sm"
+                  className="px-3 py-1 rounded-full bg-yellow border border-accent/60 text-on-yellow text-xs sm:text-sm"
                 >
                   {tag}
                 </span>
@@ -105,7 +105,7 @@ export default function Certificate() {
                 </p>
               </div>
 
-              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow/70 text-on-surface">
+              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow text-on-yellow dark:bg-nord13 dark:text-nord0">
                 2025
               </span>
             </div>
@@ -114,7 +114,7 @@ export default function Certificate() {
               {["IBM", "AI", "Granite"].map((tag) => (
                 <span
                   key={tag}
-                  className="px-3 py-1 rounded-full bg-yellow/70 border border-accent/60 text-on-surface text-xs sm:text-sm"
+                  className="px-3 py-1 rounded-full bg-yellow border border-accent/60 text-on-yellow text-xs sm:text-sm"
                 >
                   {tag}
                 </span>
@@ -144,7 +144,7 @@ export default function Certificate() {
                 </p>
               </div>
 
-              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow/70 text-on-surface">
+              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow text-on-yellow dark:bg-nord13 dark:text-nord0">
                 2025
               </span>
             </div>
@@ -153,7 +153,7 @@ export default function Certificate() {
               {["AI", "IBM", "Hacktiv8"].map((tag) => (
                 <span
                   key={tag}
-                  className="px-3 py-1 rounded-full bg-yellow/70 border border-accent/60 text-on-surface text-xs sm:text-sm"
+                  className="px-3 py-1 rounded-full bg-yellow border border-accent/60 text-on-yellow text-xs sm:text-sm"
                 >
                   {tag}
                 </span>
@@ -189,7 +189,7 @@ export default function Certificate() {
                 </p>
               </div>
 
-              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow/70 text-on-surface">
+              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow text-on-yellow dark:bg-nord13 dark:text-nord0">
                 2026
               </span>
             </div>
@@ -198,7 +198,7 @@ export default function Certificate() {
               {["Teaching Assistant", "Career", "Amikom"].map((tag) => (
                 <span
                   key={tag}
-                  className="px-3 py-1 rounded-full bg-yellow/70 border border-accent/60 text-on-surface text-xs sm:text-sm"
+                  className="px-3 py-1 rounded-full bg-yellow border border-accent/60 text-on-yellow text-xs sm:text-sm"
                 >
                   {tag}
                 </span>
@@ -234,7 +234,7 @@ export default function Certificate() {
                 </p>
               </div>
 
-              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow/70 text-on-surface">
+              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow text-on-yellow dark:bg-nord13 dark:text-nord0">
                 2026
               </span>
             </div>
@@ -243,7 +243,7 @@ export default function Certificate() {
               {["Teaching Assistant", "Career", "Amikom"].map((tag) => (
                 <span
                   key={tag}
-                  className="px-3 py-1 rounded-full bg-yellow/70 border border-accent/60 text-on-surface text-xs sm:text-sm"
+                  className="px-3 py-1 rounded-full bg-yellow border border-accent/60 text-on-yellow text-xs sm:text-sm"
                 >
                   {tag}
                 </span>
@@ -279,7 +279,7 @@ export default function Certificate() {
                 </p>
               </div>
 
-              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow/70 text-on-surface">
+              <span className="self-start whitespace-nowrap text-xs sm:text-sm px-3 py-1 rounded-full bg-yellow text-on-yellow dark:bg-nord13 dark:text-nord0">
                 2026
               </span>
             </div>
@@ -288,7 +288,7 @@ export default function Certificate() {
               {["Coordinator", "Career", "Amikom"].map((tag) => (
                 <span
                   key={tag}
-                  className="px-3 py-1 rounded-full bg-yellow/70 border border-accent/60 text-on-surface text-xs sm:text-sm"
+                  className="px-3 py-1 rounded-full bg-yellow border border-accent/60 text-on-yellow text-xs sm:text-sm"
                 >
                   {tag}
                 </span>

@@ -41,7 +41,7 @@ export default function ProjectCard({ project }) {
               border
               border-accent/60
               bg-yellow
-              text-on-surface
+              text-on-yellow
               font-semibold
               text-xs
               sm:text-sm
@@ -75,8 +75,8 @@ export default function ProjectCard({ project }) {
               gap-2
               px-3 py-1.5
               rounded-lg
-              bg-yellow/70
-              text-on-surface
+              bg-yellow
+              text-on-yellow
               hover:bg-accent-strong
               hover:text-paper
               transition

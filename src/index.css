@@ -2,20 +2,82 @@
 
 @theme {
   --font-sans: "Redaction", Georgia, serif;
+
+  /* Light theme (current) */
   --color-paper: #fbf1c7;
   --color-surface: #f2e5bc;
   --color-surface-dark: #3c3836;
+  --color-footer: #282828;
+  --color-footer-card: #3c3836;
+  --color-footer-line: #665c54;
   --color-on-surface: #fbf1c7;
   --color-ink: #282828;
   --color-body: #3c3836;
   --color-muted: #665c54;
+  --color-section-copy: #4c453f;
   --color-line: #d5c4a1;
   --color-accent: #8f3f04;
   --color-accent-soft: #9d0006;
-  --color-accent-strong: #af3a03;
+  --color-accent-strong: #8f3f04;
   --color-green: #427b58;
+  --color-shell-green: #689d6a;
   --color-yellow: #d79921;
+  --color-on-yellow: #282828;
   --color-accent-shadow: rgb(181 118 20 / 0.16);
+
+  /* Nord dark theme */
+  --nord0: #2e3440;
+  --nord1: #3b4252;
+  --nord2: #434c5e;
+  --nord3: #4c566a;
+  --nord4: #d8dee9;
+  --nord5: #e5e9f0;
+  --nord6: #eceff4;
+  --nord7: #8fbcbb;
+  --nord8: #88c0d0;
+  --nord9: #81a1c1;
+  --nord10: #5e81ac;
+  --nord11: #bf616a;
+  --nord12: #d08770;
+  --nord13: #ebcb8b;
+  --nord14: #a3be8c;
+  --nord15: #b48ead;
+}
+
+/* Dark theme overrides via [data-theme="dark"] on <html> */
+html[data-theme="dark"] {
+  --color-paper: var(--nord0);
+  --color-surface: var(--nord1);
+  --color-surface-dark: var(--nord2);
+  --color-footer: var(--nord0);
+  --color-footer-card: var(--nord1);
+  --color-footer-line: var(--nord3);
+  --color-on-surface: var(--nord4);
+  --color-ink: var(--nord6);
+  --color-body: var(--nord4);
+  --color-muted: var(--nord3);
+  --color-section-copy: var(--nord5);
+  --color-line: var(--nord2);
+  --color-accent: var(--nord8);
+  --color-accent-soft: var(--nord7);
+  --color-accent-strong: var(--nord10);
+  --color-green: var(--nord14);
+  --color-shell-green: var(--nord14);
+  --color-yellow: var(--nord13);
+  --color-on-yellow: var(--nord0);
+  --color-accent-shadow: rgb(136 192 208 / 0.18);
+
+  /* Background decor glow colors for dark mode */
+  --bg-glow-yellow: var(--nord13);
+  --bg-glow-green: var(--nord14);
+  --bg-glow-accent: var(--nord10);
+}
+
+/* Light theme background glow overrides */
+html[data-theme="light"] {
+  --bg-glow-yellow: #d79921;
+  --bg-glow-green: #427b58;
+  --bg-glow-accent: #8f3f04;
 }
 
 html {
@@ -28,9 +90,46 @@ body {
   background: var(--color-paper);
   color: var(--color-body);
   font-family: "Redaction", Georgia, serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 ::selection {
   background: #d79921;
   color: #282828;
+}
+
+html[data-theme="dark"] ::selection {
+  background: var(--nord10);
+  color: var(--nord0);
+}
+
+/* Theme toggle button styles */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+  color: var(--color-body);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--color-surface-dark);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.theme-toggle svg {
+  width: 20px;
+  height: 20px;
 }

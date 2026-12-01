@@ -5,10 +5,10 @@ export default function About() {
     <AnimatedSection id="about" className="px-5 py-16 sm:px-6 md:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 text-center md:mb-12">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-accent">Profile</p>
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-accent-strong">Profile</p>
           <h1 className="text-3xl font-bold text-ink md:text-4xl">About Me</h1>
         </div>
-        <p className="mx-auto max-w-3xl text-sm leading-8 text-muted sm:text-base mb-12 md:mb-16">Get to know more about who I am, my educational background, and what drives my passion for web development.</p>
+        <p className="mx-auto max-w-3xl text-sm leading-8 text-section-copy sm:text-base mb-12 md:mb-16">Get to know more about who I am, my educational background, and what drives my passion for web development.</p>
         <div className="grid gap-6 lg:gap-8 md:grid-cols-2">
           <article className="rounded-2xl border border-line bg-surface-dark p-6 sm:p-8 transition hover:border-accent hover:shadow-lg">
             <h2 className="text-xl font-semibold text-on-surface mb-5 sm:text-2xl sm:mb-6">Who Am I?</h2>
